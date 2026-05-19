@@ -1,0 +1,14 @@
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\bin\Debug\net10.0\ContactApp.exe
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\bin\Debug\net10.0\ContactApp.deps.json
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\bin\Debug\net10.0\ContactApp.runtimeconfig.json
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\bin\Debug\net10.0\ContactApp.dll
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\bin\Debug\net10.0\ContactApp.pdb
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.AssemblyInfoInputs.cache
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.AssemblyInfo.cs
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.csproj.CoreCompileInputs.cache
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.dll
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\refint\ContactApp.dll
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.pdb
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ContactApp.genruntimeconfig.cache
+C:\Users\ZAYNAB\OneDrive\Desktop\MGQS\ContactApp\obj\Debug\net10.0\ref\ContactApp.dll
